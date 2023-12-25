@@ -2,7 +2,7 @@
 * [Installation](https://github.com/Mubarrat/scripts-loader/wiki#Installation)
   * [Download](https://github.com/Mubarrat/scripts-loader/wiki#Download)
   * [Link](https://github.com/Mubarrat/scripts-loader/wiki#Link)
-  * [npm](https://github.com/Mubarrat/scripts-loader/wiki#npm)
+  * [npm](https://github.com/Mubarrat/scripts-loader/wiki#npm-installation)
 * [Usage](https://github.com/Mubarrat/scripts-loader/wiki/Usage)
   * [Examples](https://github.com/Mubarrat/scripts-loader/wiki/Usage#examples)
   * [API Documentation](https://github.com/Mubarrat/scripts-loader/wiki/Usage#api-documentation)
