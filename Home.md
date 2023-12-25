@@ -105,11 +105,7 @@ Each rendering mode offers distinct advantages and considerations, with the choi
 
 Prioritizing document injection over AJAX loading ensures better script control, minimized security risks, and enhanced cross-browser compatibility within web applications.
 
----
-
-And here is the table comparing Document Injection and AJAX Loading:
-
----
+Side-By-Side Comparison:
 
 |Criteria|Document Injection|AJAX Loading|
 |--|--|--|
