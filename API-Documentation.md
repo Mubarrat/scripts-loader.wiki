@@ -1,13 +1,13 @@
 # Scripts-Loader JavaScript Library API Documentation
 
-## detectFormatXmlOrJson
+## `detectFormatXmlOrJson`
 
 - **Description:** Determines the format (XML or JSON) of the provided script configuration.
 - **Parameters:** 
   - `data`: The script configuration data as a string.
 - **Returns:** A string indicating the detected format ("xml" or "json").
 
-## loadScript
+## `loadScript`
 
 - **Description:** Loads scripts using the Scripts Loader library based on the specified rendering mode.
 - **Parameters:**
@@ -15,14 +15,14 @@
   - `renderer`: The chosen rendering mode ("document" or "ajax").
 - **Returns:** None
 
-## ScriptArray
+## `ScriptArray`
 
 - **Description:** Represents an array structure for managing script objects.
 - **Properties:**
   - `add(scriptObject)`: Adds a script object to the ScriptArray.
   - `names`: An array containing names of the script objects.
 
-## ScriptObject
+## `ScriptObject`
 
 - **Description:** Defines the structure of a single script object.
 - **Properties:**
@@ -35,49 +35,49 @@
 
 ### Methods for XML Handling
 
-- **$ls.xml.document(data)**
+- **`$ls.xml.document(data)`**
   - **Description:** Loads scripts in document mode from XML data.
   - **Parameters:** `data`: XML data as a string.
   
-- **$ls.xml.ajax(data)**
+- **`$ls.xml.ajax(data)`**
   - **Description:** Loads scripts in AJAX mode from XML data.
   - **Parameters:** `data`: XML data as a string.
 
 ### Methods for JSON Handling
 
-- **$ls.json.document(data)**
+- **`$ls.json.document(data)`**
   - **Description:** Loads scripts in document mode from JSON data.
   - **Parameters:** `data`: JSON data as a string.
   
-- **$ls.json.ajax(data)**
+- **`$ls.json.ajax(data)`**
   - **Description:** Loads scripts in AJAX mode from JSON data.
   - **Parameters:** `data`: JSON data as a string.
 
 ### Methods for Generic Handling
 
-- **$ls.document(data)**
+- **`$ls.document(data)`**
   - **Description:** Loads scripts in document mode.
   - **Parameters:** `data`: Array of script objects.
 
-- **$ls.ajax(data)**
+- **`$ls.ajax(data)`**
   - **Description:** Loads scripts in AJAX mode.
   - **Parameters:** `data`: Array of script objects.
 
 ## Validation Functions
 
-### validateAsScriptArray
+### `validateAsScriptArray`
 
 - **Description:** Validates data as a ScriptArray.
 - **Parameters:** `data`: Data to be validated.
 - **Returns:** A validated ScriptArray.
 
-### validateJsonAsScriptArray
+### `validateJsonAsScriptArray`
 
 - **Description:** Validates JSON data as a ScriptArray.
 - **Parameters:** `data`: JSON data as a string.
 - **Returns:** A validated ScriptArray.
 
-### validateXmlAsScriptArray
+### `validateXmlAsScriptArray`
 
 - **Description:** Validates XML data as a ScriptArray.
 - **Parameters:** `data`: XML data as a string.
