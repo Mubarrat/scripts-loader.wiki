@@ -131,7 +131,7 @@ const script = {
 $ls(script);
 ```
 
-### Scenario 11: On-Demand Script Loading
+### Scenario 10: On-Demand Script Loading
 
 Utilize your library to load scripts when a specific action occurs:
 
