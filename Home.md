@@ -75,7 +75,7 @@ Document injection involves adding script tags directly to the DOM, enabling pre
 AJAX loading entails fetching scripts from remote sources through asynchronous requests:
 
 - **Execution Mechanism:** Employs methods like `new Function()` or `eval()` for executing fetched scripts, potentially posing security risks without proper validation.
-- **Asynchronous Loading:** Allows parallel loading of scripts, enhancing performance, but might lead to dependency-related issues if not handled meticulously.
+- **Asynchronous Loading:** Allows parallel loading of scripts, potentially improving performance but necessitates careful handling of dependencies.
 - **Browser Compatibility:** Might face constraints due to Cross-Origin Resource Sharing (CORS) policies, impacting compatibility across different browsers.
 
 Each rendering mode offers distinct advantages and considerations, with the choice between them depending on factors like security requirements, script complexity, and dependency management within your application.
