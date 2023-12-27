@@ -50,10 +50,10 @@ Visit our [package page](https://github.com/Mubarrat/scripts-loader/pkgs/npm/scr
 
 Developers working within Integrated Development Environments (IDEs) can benefit from structured formats enhancing the editing experience:
 
-1. [JSON Schema](https://cdn.jsdelivr.net/gh/Mubarrat/scripts-loader@1.x/schema.json)
+1. [JSON Schema](https://cdn.jsdelivr.net/gh/Mubarrat/scripts-loader@main/schema.json)
    - JSON format schema for validation and code hinting in compatible IDEs.
 
-2. [XSD Schema](https://cdn.jsdelivr.net/gh/Mubarrat/scripts-loader@1.x/schema.xsd)
+2. [XSD Schema](https://cdn.jsdelivr.net/gh/Mubarrat/scripts-loader@main/schema.xsd)
    - XSD format schema aiding XML-based editing environments, facilitating validation and autocomplete functionalities.
 
 These schemas prove invaluable, ensuring script compatibility, validating configurations, and enhancing the overall development process within supported IDEs.
