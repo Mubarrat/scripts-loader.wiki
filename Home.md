@@ -24,7 +24,7 @@ By focusing specifically on JavaScript loading and dependency management, our li
 Access our latest [release files](https://github.com/Mubarrat/scripts-loader/releases) directly from this GitHub repository.
 
 #### Contents
-Upon download and extraction, you'll find a structure resembling this:
+Download and extract it, you'll find a structure like this:
 ```
 scripts-loader
 ├── scripts-loader.js
