@@ -47,7 +47,7 @@
 
 ### 3. **How do I handle script dependencies with different rendering modes?**
 
-**Answer:** Ensure consistency in handling dependencies across rendering modes. Sequential loading (document mode) or parallel loading (AJAX mode) might require different dependency management strategies.
+**Answer:** Ensure consistency in handling dependencies across rendering modes. Sequential loading (document injection) or parallel loading (AJAX loading) might require different dependency management strategies.
 
 ### 4. **Can I use the library in a server-side environment?**
 
