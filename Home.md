@@ -5,7 +5,7 @@
 The Scripts Loader Wiki acts as your comprehensive guide to efficiently managing and dynamically loading JavaScript files within web applications. This lightweight library simplifies script management, adeptly handles dependencies, and seamlessly integrates external scripts. Its flexible loading strategies promise a reliable solution to manage script loading complexities, empowering developers in their web application development process.
 
 > [!NOTE]
-> While the library supports TypeScript during development, the released version includes only JavaScript files and a map file. This deliberate choice ensures ease of use without additional dependencies or frameworks.
+> While the library supports TypeScript during development, the released version includes only JavaScript files and a map file. This ensures ease of use without additional dependencies or frameworks.
 
 ## Purpose
 
