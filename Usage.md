@@ -8,7 +8,7 @@ Learn how to load simple scripts using the Scripts Loader:
 
 ```javascript
 const myScripts = [
-  { name: "jquery", sources: ["https://code.jquery.com/jquery-3.6.0.min.js"] },
+  { name: "jquery", sources: ["https://code.jquery.com/jquery-3.7.1.min.js"] },
   { name: "my-custom-script", sources: ["/path/to/my-script.js"], dependencies: ["jquery"] }
 ];
 
