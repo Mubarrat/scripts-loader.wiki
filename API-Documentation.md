@@ -61,28 +61,33 @@
 
 - **`$ls.document(data)`** or **`$ls(data)`**
   - **Description:** Loads scripts in document mode.
-  - **Parameters:** `data`: Array of script objects.
+  - **Parameters:**
+    - `data: {}[]`: Array of script objects.
 
 - **`$ls.ajax(data)`**
   - **Description:** Loads scripts in AJAX mode.
-  - **Parameters:** `data`: Array of script objects.
+  - **Parameters:**
+    - `data: {}[]`: Array of script objects.
 
 ## Validation Functions
 
 ### `validateAsScriptArray`
 
 - **Description:** Validates data as a ScriptArray.
-- **Parameters:** `data`: Data to be validated.
+- **Parameters:**
+  - `data: {}[]`: Data to be validated.
 - **Returns:** A validated ScriptArray.
 
 ### `validateJsonAsScriptArray`
 
 - **Description:** Validates JSON data as a ScriptArray.
-- **Parameters:** `data`: JSON data as a string.
+- **Parameters:**
+  - `data: string`: JSON data as a string.
 - **Returns:** A validated ScriptArray.
 
 ### `validateXmlAsScriptArray`
 
 - **Description:** Validates XML data as a ScriptArray.
-- **Parameters:** `data`: XML data as a string.
+- **Parameters:**
+  - `data: string`: XML data as a string.
 - **Returns:** A validated ScriptArray.
