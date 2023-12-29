@@ -165,7 +165,7 @@ AJAX loading entails fetching scripts from remote sources through asynchronous r
 - **Asynchronous Loading:** Allows parallel loading of scripts, potentially improving performance but necessitates careful handling of dependencies.
 - **Browser Compatibility:** Might face constraints due to Cross-Origin Resource Sharing (CORS) policies, impacting compatibility across different browsers.
 
-### 3. **Fetching**  `Added in version 1.1.0`
+### 3. **Fetching** *`Added In Version 1.1.0`*
 
 The "Fetching" mode combines the modern `fetch()` API with the potential use of the `new Function()` constructor for script execution:
 
