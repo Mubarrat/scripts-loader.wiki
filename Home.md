@@ -46,6 +46,8 @@ https://cdn.jsdelivr.net/gh/Mubarrat/scripts-loader@1.x/dist/scripts-loader.min.
 ### npm Installation
 Visit our [package page](https://github.com/Mubarrat/scripts-loader/pkgs/npm/scripts-loader).
 
+## Implementation and Result
+
 ### Implementation
 ```json
 [
