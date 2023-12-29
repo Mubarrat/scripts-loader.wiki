@@ -60,7 +60,7 @@ These schemas prove invaluable, ensuring script compatibility, validating config
 
 ## Rendering Mode
 
-The Scripts Loader offers two distinct rendering modes, each with its approach and considerations regarding script loading and execution:
+The Scripts Loader offers three distinct rendering modes, each with its approach and considerations regarding script loading and execution:
 
 ### 1. **Document Injection**
 
@@ -77,6 +77,15 @@ AJAX loading entails fetching scripts from remote sources through asynchronous r
 - **Execution Mechanism:** Employs methods like `new Function()` or `eval()` for executing fetched scripts, potentially posing security risks without proper validation.
 - **Asynchronous Loading:** Allows parallel loading of scripts, potentially improving performance but necessitates careful handling of dependencies.
 - **Browser Compatibility:** Might face constraints due to Cross-Origin Resource Sharing (CORS) policies, impacting compatibility across different browsers.
+
+### 3. **Fetching** `Added in version 1.1.0`
+
+The "Fetching" mode combines the modern `fetch()` API with the potential use of the `new Function()` constructor for script execution:
+
+- **Modern API Integration:** Leverages the `fetch()` API for making network requests, offering a cleaner promise-based syntax for handling requests and responses.
+- **Potential Script Execution:** Might employ the `new Function()` constructor for executing fetched scripts, potentially posing security risks without proper validation.
+- **Asynchronous Nature:** Operates asynchronously, allowing parallel loading of scripts and potentially enhancing performance.
+- **CORS Handling:** Adheres to Cross-Origin Resource Sharing (CORS) policies, enabling secure data exchange between different origins.
 
 Each rendering mode offers distinct advantages and considerations, with the choice between them depending on factors like security requirements, script complexity, and dependency management within your application.
 
@@ -108,10 +117,10 @@ Prioritizing document injection over AJAX loading ensures better script control,
 
 Side-By-Side Comparison:
 
-|Criteria|Document Injection|AJAX Loading|
-|--|--|--|
-|**Execution Control**|Utilizes `document.head` and `onload/onerror` events for controlled execution and error handling.|Uses methods like `new Function()` or `eval()` for script execution.|
-|**Loading Mechanism**|Sequential loading ensures scripts execute in defined order, managing dependencies effectively.|Asynchronous loading allows parallel loading but might lead to dependency issues.|
-|**Security Consideration**|Mitigates XSS risks by specifying script sources within code, reducing XSS attack surface.|Might pose higher security risks if script validation is not stringent.|
-|**Browser Compatibility**|Typically exhibits better compatibility across browsers, operating within the webpage's origin.|Might face constraints due to Cross-Origin Resource Sharing (CORS) policies.|
-|**Code Complexity**|Simpler code structure aids readability and maintenance, particularly with complex dependencies.|Might involve more intricate code for handling asynchronous loading scenarios.|
+|Criteria|Document Injection|AJAX Loading|Fetching Mode|
+|---|---|---|---|
+|**Execution Control**| Uses `document.head` and `onload/onerror` for controlled execution and error handling. | Utilizes methods like `new Function()` or `eval()` for script execution, potentially posing security risks. | Leverages the modern `fetch()` API for making network requests and handling responses and may use `new Function()`. |
+|**Loading Mechanism**| Sequential loading ensures scripts execute in a defined order, managing dependencies effectively. | Asynchronous loading allows parallel loading but might lead to dependency issues. | Operates asynchronously, enabling parallel script loading and offers enhanced performance possibilities. |
+|**Security Consideration**| Mitigates XSS risks by specifying script sources within code, reducing XSS attack surface. | May pose higher security risks if script validation is not stringent. | Adheres to CORS policies, ensuring secure data exchange between origins and may require validation for scripts. |
+|**Browser Compatibility**| Typically exhibits better compatibility across browsers, operating within the webpage's origin. | Might face constraints due to Cross-Origin Resource Sharing (CORS) policies. | Offers modern support across various browsers and network environments. |
+|**Code Complexity**| Simpler code structure aids readability and maintenance, particularly with complex dependencies. | Might involve more intricate code for handling asynchronous loading scenarios. | Provides a cleaner and more intuitive promise-based syntax for handling network requests and responses. |
