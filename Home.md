@@ -89,7 +89,7 @@ The "Fetching" mode combines the modern `fetch()` API with the potential use of 
 
 Each rendering mode offers distinct advantages and considerations, with the choice between them depending on factors like security requirements, script complexity, and dependency management within your application.
 
-**Why Document Injection and Fetching Over AJAX Loading?**
+### **Why Document Injection and Fetching Over AJAX Loading?**
 
 1. **Execution Control and Loading Mechanism:**
 
@@ -134,7 +134,7 @@ Each rendering mode offers distinct advantages and considerations, with the choi
 
 Prioritizing document injection and fetching over AJAX loading ensures better script control, minimized security risks, enhanced cross-browser compatibility, and improved performance possibilities within web applications.
 
-Side-By-Side Comparison:
+### Side-By-Side Comparison:
 
 |Criteria|Document Injection|AJAX Loading|Fetching Mode|
 |---|---|---|---|
