@@ -89,38 +89,57 @@ The "Fetching" mode combines the modern `fetch()` API with the potential use of 
 
 Each rendering mode offers distinct advantages and considerations, with the choice between them depending on factors like security requirements, script complexity, and dependency management within your application.
 
-## Why Document Injection Over AJAX Loading?
+**Why Document Injection and Fetching Over AJAX Loading?**
 
-**1. Execution Control with Document Rendering:**
+1. **Execution Control and Loading Mechanism:**
 
-- **Document.head and onload/onerror Events:** Leverages these browser features for controlled script execution, ensuring defined order and handling errors through `onerror`.
+    - **Document Injection:**
+        - Utilizes `document.head` and `onload/onerror` events for controlled script execution, ensuring defined order and synchronous loading.
+        - Sequential loading ensures precise control over dependencies, mitigating asynchronous loading issues.
+    
+    - **Fetching:**
+        - Leverages the modern `fetch()` API for making network requests and handling responses asynchronously.
+        - Enables parallel script loading, potentially enhancing performance without compromising dependency management.
+    
+    - **AJAX Loading:**
+        - Utilizes methods like `new Function()` or `eval()` for script execution fetched via AJAX, potentially posing security risks without proper validation.
+        - Asynchronous loading allows parallel loading but might lead to dependency challenges.
 
-- **Sequential Loading:** Adds scripts synchronously, crucial for managing dependencies without asynchronous loading issues.
+2. **Security Considerations:**
 
-**2. Security Considerations:**
+    - **Document Injection:**
+        - Reduces XSS attack surface by specifying script sources within the code, avoiding dynamic loading from external sources.
+        - Minimizes potential security threats due to controlled, synchronous loading.
+    
+    - **Fetching:**
+        - Adheres to CORS policies, ensuring secure data exchange between origins.
+        - Requires validation for scripts, potentially enhancing security by allowing controlled execution.
+    
+    - **AJAX Loading:**
+        - May pose higher security risks if script validation is not stringent, potentially leading to vulnerabilities.
 
-- **Mitigating XSS Risks:** Reduces XSS attack surface by specifying script sources within the code, avoiding dynamic loading from remote sources.
+3. **Browser Compatibility and Ease of Implementation:**
 
-**3. Browser Compatibility and Ease of Implementation:**
+    - **Document Injection:**
+        - Exhibits better compatibility across various browsers, operating within the webpage's origin.
+        - Offers a simplified code structure, aiding readability, and maintenance, particularly with complex dependencies.
+    
+    - **Fetching:**
+        - Provides modern support across browsers and network environments, maintaining compatibility and adapting to evolving standards.
+        - Employs a cleaner, more intuitive, promise-based syntax for handling network requests and responses.
+    
+    - **AJAX Loading:**
+        - Might face constraints due to Cross-Origin Resource Sharing (CORS) policies, impacting compatibility across different browsers.
+        - Involves potentially intricate code for handling asynchronous loading scenarios, requiring careful management of dependencies.
 
-- **Cross-Browser Compatibility:** Exhibits better compatibility across various browsers, operating within the webpage's origin.
-
-- **Simplified Code Structure:** Involves simpler code implementation, aiding readability, and maintenance, especially with complex dependencies.
-
-**4. Rendering Mechanisms:**
-
-- **Document Rendering Mode:** Utilizes `document.head` for appending scripts and employs `onload` and `onerror` events for handling successful loads or errors.
-
-- **AJAX Rendering Mode:** Involves `new Function()` or `eval()` for executing scripts fetched via AJAX, potentially posing security risks without proper validation.
-
-Prioritizing document injection over AJAX loading ensures better script control, minimized security risks, and enhanced cross-browser compatibility within web applications.
+Prioritizing document injection and fetching over AJAX loading ensures better script control, minimized security risks, enhanced cross-browser compatibility, and improved performance possibilities within web applications.
 
 Side-By-Side Comparison:
 
 |Criteria|Document Injection|AJAX Loading|Fetching Mode|
 |---|---|---|---|
 |**Execution Control**| Uses `document.head` and `onload/onerror` for controlled execution and error handling. | Utilizes methods like `new Function()` or `eval()` for script execution, potentially posing security risks. | Leverages the modern `fetch()` API for making network requests and handling responses and may use `new Function()`. |
-|**Loading Mechanism**| Sequential loading ensures scripts execute in a defined order, managing dependencies effectively. | Asynchronous loading allows parallel loading but might lead to dependency issues. | Operates asynchronously, enabling parallel script loading and offers enhanced performance possibilities. |
+|**Loading Mechanism**| Sequential loading ensures scripts execute in a defined order, managing dependencies effectively. | Asynchronous loading allows parallel loading but might lead to dependency issues. | Operates asynchronously, enabling parallel script loading, and offers enhanced performance possibilities. |
 |**Security Consideration**| Mitigates XSS risks by specifying script sources within code, reducing XSS attack surface. | May pose higher security risks if script validation is not stringent. | Adheres to CORS policies, ensuring secure data exchange between origins and may require validation for scripts. |
 |**Browser Compatibility**| Typically exhibits better compatibility across browsers, operating within the webpage's origin. | Might face constraints due to Cross-Origin Resource Sharing (CORS) policies. | Offers modern support across various browsers and network environments. |
-|**Code Complexity**| Simpler code structure aids readability and maintenance, particularly with complex dependencies. | Might involve more intricate code for handling asynchronous loading scenarios. | Provides a cleaner and more intuitive promise-based syntax for handling network requests and responses. |
+|**Code Complexity**| Simpler code structure aids readability and maintenance, particularly with complex dependencies. | Might involve more intricate code for handling asynchronous loading scenarios. | Provides a cleaner, more intuitive, promise-based syntax for handling network requests and responses. |
