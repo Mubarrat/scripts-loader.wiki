@@ -12,7 +12,7 @@
 - **Description:** Loads scripts using the Scripts Loader library based on the specified rendering mode.
 - **Parameters:**
   - `data: ScriptArray`: An array of script objects containing script details.
-  - `renderer: "document" | "ajax"`: The chosen rendering mode ("document" or "ajax").
+  - `renderer: "document" | "ajax" | "fetch"`: The chosen rendering mode ("document", "ajax", or "fetch").
 - **Returns:** None
 
 ## `ScriptArray`
@@ -44,6 +44,11 @@
   - **Description:** Loads scripts in AJAX mode from XML data.
   - **Parameters:**
     - `data: string`: XML data as a string.
+  
+- **`$ls.xml.fetch(data)`** *`Added In Version 1.1.0`*
+  - **Description:** Fetches scripts from XML data.
+  - **Parameters:**
+    - `data: string`: XML data as a string.
 
 ### Methods for JSON Handling
 
@@ -54,6 +59,11 @@
   
 - **`$ls.json.ajax(data)`**
   - **Description:** Loads scripts in AJAX mode from JSON data.
+  - **Parameters:**
+    - `data: string`: JSON data as a string.
+  
+- **`$ls.json.fetch(data)`** *`Added In Version 1.1.0`*
+  - **Description:** Fetches scripts from JSON data.
   - **Parameters:**
     - `data: string`: JSON data as a string.
 
@@ -68,6 +78,28 @@
   - **Description:** Loads scripts in AJAX mode.
   - **Parameters:**
     - `data: {}[]`: Array of script objects.
+
+- **`$ls.fetch(data)`** *`Added In Version 1.1.0`*
+  - **Description:** Fetches scripts.
+  - **Parameters:**
+    - `data: {}[]`: Array of script objects.
+
+### Methods for Loading Data from Url
+
+- **`$ls.url.document(url)`** or **`$ls.url(url)`**
+  - **Description:** Loads scripts in document mode.
+  - **Parameters:**
+    - `url: string`: The URL where is the data.
+
+- **`$ls.url.ajax(url)`**
+  - **Description:** Loads scripts in AJAX mode.
+  - **Parameters:**
+    - `url: string`: The URL where is the data.
+
+- **`$ls.url.fetch(url)`** *`Added In Version 1.1.0`*
+  - **Description:** Fetches scripts.
+  - **Parameters:**
+    - `url: string`: The URL where is the data.
 
 ## Validation Functions
 
