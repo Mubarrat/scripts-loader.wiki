@@ -27,6 +27,8 @@ Access our latest [release files](https://github.com/Mubarrat/scripts-loader/rel
 Download and extract it, you'll find a structure like this:
 ```
 scripts-loader
+├── scripts-loader.d.ts
+├── scripts-loader.d.ts.map
 ├── scripts-loader.js
 ├── scripts-loader.js.map
 ├── scripts-loader.min.js
